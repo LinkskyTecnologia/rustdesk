@@ -1,11 +1,11 @@
 [package]
-name = "rustdesk"
+name = "LinkSky Remote"
 version = "1.5.5"
 authors = ["rustdesk <info@rustdesk.com>"]
 edition = "2021"
 build= "build.rs"
-description = "RustDesk Remote Desktop"
-default-run = "rustdesk"
+description = "LinkSky Remote Desktop"
+default-run = "LinkSky"
 rust-version = "1.75"
 
 [lib]
